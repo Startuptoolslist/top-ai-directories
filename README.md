@@ -70,6 +70,7 @@ Sponsored by [There's an AI](https://theresanai.com)
 | [AI Trendz](https://directory.surf/go/ai-trendz) | 17 | Find AI tools that will change your life |
 | [ToolsAI](https://directory.surf/go/toolsai) | 17 | Best AI tools directory |
 | [There's An AI](https://directory.surf/go/theres-an-ai) | 15 | A curated collection of top AI tools |
+| [Stepthrough](https://learn.ynteractive.com/content/ai-tools) | 15 | Free AI tools directory with hands-on lessons and free listings |
 | [AI Pedia Hub](https://directory.surf/go/ai-pedia-hub) | 14 | Discover what AI can do for you |
 | [AItrendytools](https://directory.surf/go/aitrendytools) | 13 | Find a comprehensive list of AI tools with AItrendytools |
 | [NeonRev](https://directory.surf/go/neonrev) | 13 | Best AI tools at your fingertips |
